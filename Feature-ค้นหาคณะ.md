@@ -14,6 +14,10 @@
 
 <img src="https://cdn.discordapp.com/attachments/648152796100821009/973495885210214470/unknown.png" width="90%">
 
+### ข้อมูลที่ได้จากการค้นหา
+
+<img src="https://cdn.discordapp.com/attachments/648152796100821009/973540993825644544/unknown.png" width="90%">
+
 # Acceptance Test
 | Case No  | Case name | Case description | input: title | input: tagInput | input: previewImage | input : Files | Expected result |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
