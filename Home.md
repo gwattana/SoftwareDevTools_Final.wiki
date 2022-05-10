@@ -1,2 +1,2 @@
 Welcome to the SoftwareDevTools_Final wiki!
-* [Week 1 - Project Management tools](https://github.com/Mrsmithz/Project-SW-Dev-and-Env/wiki/Week-1---Project-Management-tools)
+* [Feature ค้นหาคณะ](https://github.com/gwattana/SoftwareDevTools_Final/wiki/Feature-%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%93%E0%B8%B0)
