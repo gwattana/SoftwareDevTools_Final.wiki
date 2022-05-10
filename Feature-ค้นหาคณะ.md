@@ -1,6 +1,6 @@
 # User Flow
 <br>
-<img src="https://github.com/Mrsmithz/Project-SW-Dev-and-Env/blob/main/src/assignment/flow/user_flow_1.jpg?raw=true" width="100%">
+หน้าค้นหาคณะที่รับสมัคร
 <br>
 <br>
 
