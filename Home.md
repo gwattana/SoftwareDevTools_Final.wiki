@@ -4,5 +4,5 @@
 # Project Management tools
 * [Trello](https://trello.com/b/5wHEFG8s/final)
 
-#Commit Rule
+# Commit Rule
 * [Commit Rule](https://github.com/gwattana/SoftwareDevTools_Final/wiki/Commit-Rule)
