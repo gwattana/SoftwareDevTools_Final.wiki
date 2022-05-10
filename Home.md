@@ -6,3 +6,4 @@
 
 # Commit Message & Branch Strategy & GitHub Working Process
 * [Commit Rule](https://github.com/gwattana/SoftwareDevTools_Final/wiki/Commit-Rule)
+* [Branch-Strategy-&-Github-Working-Process](https://github.com/gwattana/SoftwareDevTools_Final/wiki/Branch-Strategy-&-Github-Working-Process)
